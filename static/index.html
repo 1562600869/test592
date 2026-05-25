@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌱 植物浇水提醒</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>🌱 植物浇水提醒</h1>
+        <p class="subtitle">记录家里的植物，按时浇水</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>添加植物</h2>
+            <form id="plant-form">
+                <div class="form-row">
+                    <label>
+                        名称
+                        <input type="text" id="name" required placeholder="例如：绿萝">
+                    </label>
+                    <label>
+                        浇水周期（天）
+                        <input type="number" id="cycle" min="1" required value="7">
+                    </label>
+                    <label>
+                        上次浇水日期
+                        <input type="date" id="last_watered" required>
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label class="full">
+                        备注
+                        <input type="text" id="notes" placeholder="喜阴，避免直射阳光…">
+                    </label>
+                </div>
+                <button type="submit" class="btn-primary">添加</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>我的植物 <span id="count" class="count">0</span></h2>
+            <div id="plants" class="plants"></div>
+            <div id="empty" class="empty">还没有植物，快去添加一棵吧 🌿</div>
+        </section>
+    </main>
+
+    <footer>
+        <small>本地运行 · 数据保存在 plants.db</small>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
